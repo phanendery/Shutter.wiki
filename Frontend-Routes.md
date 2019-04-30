@@ -15,7 +15,7 @@ These following routes will be defined in `App` and will render components betwe
      * `SessionForm`
 * `/feed`
      * `PicIndex`
-          * `PicIndexItem`
+               * `PicIndexItem`
 * `/users/:userId`
      *`ProfileComponent`
      *`PicIndex`
