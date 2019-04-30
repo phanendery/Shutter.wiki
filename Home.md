@@ -4,5 +4,5 @@ This is a website clone of 500px. The primary focus will be selling a platform f
 
 Shutter Live - (Coming Soon)
 
-*[MVP List](https://github.com/phanendery/Full-Stack-Project/wiki/MVP-List)
-*[Schema](https://github.com/phanendery/Full-Stack-Project/wiki/Schema)
+* [MVP List](https://github.com/phanendery/Full-Stack-Project/wiki/MVP-List)
+* [Schema](https://github.com/phanendery/Full-Stack-Project/wiki/Schema)
