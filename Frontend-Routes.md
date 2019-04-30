@@ -17,7 +17,7 @@ These following routes will be defined in `App` and will render components betwe
      * `PicIndex`
           - `PicIndexItem`
 * `/users/:userId`
-       * `ProfileComponent`
+     * `ProfileComponent`
        * `PicIndex`
        * `PicIndexItem`
 * `/pics/new`
