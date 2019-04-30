@@ -17,13 +17,13 @@ These following routes will be defined in `App` and will render components betwe
      -`PicIndex`
           -`PicIndexItem`
 * `/users/:userId`
-    -`ProfileComponent`
-    -`PicIndex`
-    -`PicIndexItem`
+     -`ProfileComponent`
+     -`PicIndex`
+     -`PicIndexItem`
 * `/pics/new`
-    -`UploadPicForm`
+     -`UploadPicForm`
 *`/pics/:picId`
-    -`PicShow`
+     -`PicShow`
 
 
 
