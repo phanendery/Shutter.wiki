@@ -2,7 +2,7 @@ Welcome to the Shutter wiki!
 
 This is a website clone of 500px!
 
-# # # Shutter Design Documents
+# Shutter Design Documents
 
 Shutter Live - (Coming Soon)
 
