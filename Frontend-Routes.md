@@ -22,7 +22,7 @@ These following routes will be defined in `App` and will render components betwe
      * `PicIndexItem`
 * `/pics/new`
      * `UploadPicForm`
-*`/pics/:picId`
+* `/pics/:picId`
      * `PicShow`
 
 
