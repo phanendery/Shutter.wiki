@@ -1,6 +1,8 @@
-Welcome to the Full-Stack-Project wiki!
+Welcome to the Shutter wiki!
 
-This is a website clone of 500px. The primary focus will be selling a platform for photographers around the world to share and sell their Art.
+This is a website clone of 500px!
+
+# # # Shutter Design Documents
 
 Shutter Live - (Coming Soon)
 
