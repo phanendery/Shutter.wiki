@@ -8,22 +8,22 @@ Components
 These following routes will be defined in `App` and will render components between `NavBar` and `Footer`.
 
 * `/`
-     - `Main Page`
+     * `Main Page`
 * `/login`
-     -`SessionForm`
+     * `SessionForm`
 * `/signup`
-     -`SessionForm`
+     * `SessionForm`
 * `/feed`
-     -`PicIndex`
-          -`PicIndexItem`
+     * `PicIndex`
+          * `PicIndexItem`
 * `/users/:userId`
-     -`ProfileComponent`
-     -`PicIndex`
-     -`PicIndexItem`
+     *`ProfileComponent`
+     *`PicIndex`
+     *`PicIndexItem`
 * `/pics/new`
-     -`UploadPicForm`
+     *`UploadPicForm`
 *`/pics/:picId`
-     -`PicShow`
+     *`PicShow`
 
 
 
