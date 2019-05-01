@@ -4,33 +4,31 @@
     pics: {
       1: {
         id: 1,
-        img_name,
-        img_file,
+        imgName,
+        imgFile,
         authorId: 11,
       },
       2: {
         id: 2,
-        img_name,
-        img_file,
+        imgName,
+        imgFile,
         authorId: 25,
       },
       3: {
         id: 3,
-        img_name,
-        img_file,
+        imgName,
+        imgFile,
         authorId: 11,
       }
     },
     users: {
       11: {
         id: 11,
-        username: "picasso",
-        authoredPicId: [1, 3],        
+        username: "picasso"       
       },
       25: {
         id: 25,
-        username: "mikal",
-        authoredPicID: [2],
+        username: "mikal"
       }
     },
     userFollows: {
