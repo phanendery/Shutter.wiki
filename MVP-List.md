@@ -31,6 +31,9 @@ Shutter, a 500px clone, is a photo hosting application that allows users to publ
 # 7. Discover(Tentative)
 
 * Users and search for tags and users 
+
 # 8. Notifications (Tentative)
 * Users get an alert when someone follows or like their photo
+
+# 9. Production README
 
