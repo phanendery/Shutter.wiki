@@ -4,9 +4,9 @@ Shutter, a 500px clone, is a photo hosting application that allows users to publ
 
 # 2. New Account creation, login, guest/demo login (2 Days)
 
-    *  Users can sign up, sign in, log out
-*      Users can use a demo login to visit the site
-*      Users cannot post pictures or follow unless logged in
+* Users can sign up, sign in, log out
+* Users can use a demo login to visit the site
+* Users cannot post pictures or follow unless logged in
 
 # 3. Pictures (2 Days)
      * Users can upload pictures 
