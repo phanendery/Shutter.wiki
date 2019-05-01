@@ -6,20 +6,20 @@
 
 # users
  
-* `GET /api/users - ????`
-* `POST /api/users - sign up`
+* `GET /api/users - user sign up page`
+* `POST /api/users - user can sign up`
 
 # session
 
-* `POST /api/session - log in`
-* `DELETE /api/session - log out`
+* `POST /api/session - user log in`
+* `DELETE /api/session - user log out`
 
 # pictures
 
-* `GET /api/pics` - returns relevant pictures (filtered by data/params)
-* `GET /api/pics/:id` - returns picture
-* `POST /api/pics` - uploads a picture
-* `DELETE /api/chirps/:id` - remove a chirp 
+* `GET /api/pictures` - returns relevant picture (filtered by data/params)
+* `GET /api/pictures/:id` - returns picture with the matching id
+* `POST /api/pictures` - user uploads a picture 
+* `DELETE /api/pictures/:id` - users remove a picture with the matching id
 
 # follows
 
