@@ -9,20 +9,28 @@ Shutter, a 500px clone, is a photo hosting application that allows users to publ
 * Users cannot post pictures or follow unless logged in
 
 # 3. Pictures (2 Days)
-     * Users can upload pictures 
-     * Users can see a list of pictures
-     * Logged in Users can comment on pictures
+
+* Users can upload pictures 
+* Users can see a list of pictures
+* Logged in Users can comment on pictures
 # 4. Follow & Likes (2 Days)
-     * Users can follow other users
-     * Users can also like other users pictures
+
+* Users can follow other users
+* Users can also like other users pictures
+
 # 5. Profile Page and Home Feed (2 days)
-     * Users have private dashboard with their followed pictures
-     * Users also have a public profile of their own work
+
+* Users have private dashboard with their followed pictures
+* Users also have a public profile of their own work
+
 # 6. Tags (Tentative)
-     * Photos can be tagged
-     * Photos can be discovered through their tags
+
+* Photos can be tagged
+* Photos can be discovered through their tags
+
 # 7. Discover(Tentative)
-     * Users and search for tags and users 
+
+* Users and search for tags and users 
 # 8. Notifications (Tentative)
-     * Users get an alert when someone follows or like their photo
+* Users get an alert when someone follows or like their photo
 
