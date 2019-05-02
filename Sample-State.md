@@ -5,19 +5,16 @@
       1: {
         id: 1,
         imgName,
-        imgFile,
         authorId: 11,
       },
       2: {
         id: 2,
         imgName,
-        imgFile,
         authorId: 25,
       },
       3: {
         id: 3,
         imgName,
-        imgFile,
         authorId: 11,
       }
     },
